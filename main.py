@@ -286,3 +286,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Add credit card validation utilities (BANKPAY-1)
 # Implementation step 1 of 5
+
+# Implement payment gateway integration (BANKPAY-1)
+# Implementation step 2 of 5
