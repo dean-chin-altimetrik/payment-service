@@ -298,3 +298,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Add unit tests for credit card processing (BANKPAY-1)
 # Implementation step 5 of 5
+
+# Add refund data models (BANKPAY-2)
+# Implementation step 1 of 5
