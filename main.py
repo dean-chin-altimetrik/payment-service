@@ -301,3 +301,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Add refund data models (BANKPAY-2)
 # Implementation step 1 of 5
+
+# Implement refund processing logic (BANKPAY-2)
+# Implementation step 2 of 5
