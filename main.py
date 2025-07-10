@@ -124,3 +124,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Implement refund processing logic (BANKPAY-2)
 # Implementation step 2 of 5
+
+# Add refund API endpoint (BANKPAY-2)
+# Implementation step 3 of 5
