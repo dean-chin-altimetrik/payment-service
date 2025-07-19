@@ -133,3 +133,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Add refund notification system (BANKPAY-2)
 # Implementation step 5 of 5
+
+# Add webhook endpoint structure (BANKPAY-3)
+# Implementation step 1 of 5
