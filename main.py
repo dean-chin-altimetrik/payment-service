@@ -316,3 +316,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Add webhook endpoint structure (BANKPAY-3)
 # Implementation step 1 of 5
+
+# Implement webhook signature verification (BANKPAY-3)
+# Implementation step 2 of 5
