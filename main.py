@@ -328,3 +328,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Add webhook logging and monitoring (BANKPAY-3)
 # Implementation step 5 of 5
+
+# Add encryption utility functions (BANKPAY-4)
+# Implementation step 1 of 5
