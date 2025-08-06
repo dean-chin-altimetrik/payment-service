@@ -151,3 +151,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Add encryption utility functions (BANKPAY-4)
 # Implementation step 1 of 5
+
+# Implement payment data encryption (BANKPAY-4)
+# Implementation step 2 of 5
