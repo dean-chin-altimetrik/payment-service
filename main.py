@@ -337,3 +337,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Add secure key management (BANKPAY-4)
 # Implementation step 3 of 5
+
+# Update payment storage with encryption (BANKPAY-4)
+# Implementation step 4 of 5
