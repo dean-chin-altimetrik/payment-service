@@ -343,3 +343,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Add encryption performance tests (BANKPAY-4)
 # Implementation step 5 of 5
+
+# Add payment metrics collection (BANKPAY-5)
+# Implementation step 1 of 5
