@@ -166,3 +166,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Add payment metrics collection (BANKPAY-5)
 # Implementation step 1 of 5
+
+# Implement analytics data aggregation (BANKPAY-5)
+# Implementation step 2 of 5
