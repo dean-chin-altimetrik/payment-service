@@ -349,3 +349,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Implement analytics data aggregation (BANKPAY-5)
 # Implementation step 2 of 5
+
+# Create dashboard API endpoints (BANKPAY-5)
+# Implementation step 3 of 5
