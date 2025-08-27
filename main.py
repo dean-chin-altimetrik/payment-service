@@ -172,3 +172,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Create dashboard API endpoints (BANKPAY-5)
 # Implementation step 3 of 5
+
+# Add payment trend analysis (BANKPAY-5)
+# Implementation step 4 of 5
