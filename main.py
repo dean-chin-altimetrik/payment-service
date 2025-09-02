@@ -178,3 +178,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Add dashboard visualization components (BANKPAY-5)
 # Implementation step 5 of 5
+
+# Add retry configuration system (BANKPAY-6)
+# Implementation step 1 of 5
