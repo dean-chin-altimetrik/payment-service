@@ -181,3 +181,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Add retry configuration system (BANKPAY-6)
 # Implementation step 1 of 5
+
+# Implement exponential backoff logic (BANKPAY-6)
+# Implementation step 2 of 5
