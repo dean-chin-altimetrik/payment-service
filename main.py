@@ -187,3 +187,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Add failed payment queue (BANKPAY-6)
 # Implementation step 3 of 5
+
+# Add retry status tracking (BANKPAY-6)
+# Implementation step 4 of 5
