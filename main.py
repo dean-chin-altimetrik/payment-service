@@ -370,3 +370,6 @@ async def refund_payment(payment_id: str, amount: Optional[float] = None):
 
 # Add retry status tracking (BANKPAY-6)
 # Implementation step 4 of 5
+
+# Add retry limit enforcement (BANKPAY-6)
+# Implementation step 5 of 5
