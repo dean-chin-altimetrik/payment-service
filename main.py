@@ -1,0 +1,105 @@
+"""
+Payment Service - Main application entry point
+"""
+from fastapi import FastAPI, HTTPException
+from pydantic import BaseModel
+from typing import Optional
+from datetime import datetime
+import uuid
+
+app = FastAPI(title="Payment Service", version="1.0.0")
+
+
+class PaymentRequest(BaseModel):
+    amount: float
+    currency: str
+    payment_method: str
+    customer_id: str
+    merchant_id: str
+
+
+class PaymentResponse(BaseModel):
+    payment_id: str
+    status: str
+    amount: float
+    created_at: datetime
+
+
+@app.post("/payments/process", response_model=PaymentResponse)
+async def process_payment(payment: PaymentRequest):
+    """Process a payment transaction"""
+    if payment.amount <= 0:
+        raise HTTPException(status_code=400, detail="Amount must be greater than 0")
+    
+    payment_id = str(uuid.uuid4())
+    return PaymentResponse(
+        payment_id=payment_id,
+        status="pending",
+        amount=payment.amount,
+        created_at=datetime.now()
+    )
+
+
+@app.get("/payments/{payment_id}")
+async def get_payment(payment_id: str):
+    """Get payment status"""
+    return {
+        "payment_id": payment_id,
+        "status": "completed",
+        "amount": 100.00
+    }
+
+
+@app.post("/payments/{payment_id}/refund")
+async def refund_payment(payment_id: str, amount: Optional[float] = None):
+    """Process a refund for a payment"""
+    return {
+        "refund_id": str(uuid.uuid4()),
+        "payment_id": payment_id,
+        "status": "processed"
+    }
+
+
+# Release 1, Commit 1
+
+# Release 1, Commit 2
+
+# Release 1, Commit 3
+
+# Release 1, Commit 4
+
+# Release 1, Commit 5
+
+# Release 2, Commit 1
+
+# Release 2, Commit 2
+
+# Release 2, Commit 3
+
+# Release 2, Commit 4
+
+# Release 2, Commit 5
+
+# Release 2, Commit 6
+
+# Release 2, Commit 7
+
+# Release 2, Commit 8
+
+# Release 2, Commit 9
+
+# Release 2, Commit 10
+
+# Release 1, Commit 1
+
+# Release 1, Commit 2
+
+# Release 1, Commit 3
+
+# Release 1, Commit 4
+
+# Release 1, Commit 5
+
+# Release 1, Commit 6
+
+
